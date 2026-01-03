@@ -1,0 +1,23 @@
+/* Page background */
+body {
+    background-color: #f0f8ff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 60px;
+}
+
+/* Heading style */
+h1 {
+    color: #e63946;
+    font-size: 42px;
+    border-bottom: 4px solid #457b9d;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+/* Paragraph style */
+p {
+    color: #1d3557;
+    font-size: 20px;
+    margin-top: 20px;
+}
